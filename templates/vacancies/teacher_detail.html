@@ -1,0 +1,49 @@
+{% extends "site_base.html" %}
+{% block title %}{{ teacher.first_name }} {{ teacher.last_name }} — HomeEdu{% endblock %}
+
+{% block content %}
+
+<div class="row">
+
+<div>
+<h1 class="h1">{{ teacher.first_name }} {{ teacher.last_name }}</h1>
+
+<p class="sub">
+{{ teacher.subject }} • {{ teacher.school }}
+</p>
+</div>
+
+<a class="btn small" href="{% url 'vacancies:list' %}">
+← Ustozlar
+</a>
+
+</div>
+
+
+<div class="grid grid2" style="margin-top:16px;">
+
+<div class="card" style="text-align:center">
+
+{% if teacher.photo %}
+
+<img src="{{ teacher.photo.url }}"
+style="width:180px;height:180px;border-radius:50%;object-fit:cover">
+
+{% endif %}
+
+</div>
+
+
+<div class="card">
+
+<div class="label">Ma'lumoti</div>
+
+<div style="margin-top:10px; line-height:1.7;">
+{{ teacher.education|linebreaks }}
+</div>
+
+</div>
+
+</div>
+
+{% endblock %}

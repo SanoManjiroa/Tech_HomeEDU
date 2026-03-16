@@ -1,0 +1,111 @@
+[33mcommit 49ae451e432a0b67da08e780a604657f0ba455b6[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m)[m
+Author: SanoManjiroa <hrmanagerprogress@gmail.com>
+Date:   Mon Mar 16 06:26:06 2026 +0500
+
+    Move mp4s out of LFS
+
+[33mcommit e970e8faab2372d16d40df2e9df9b18e4cf60bc1[m
+Author: SanoManjiroa <hrmanagerprogress@gmail.com>
+Date:   Mon Mar 16 06:02:51 2026 +0500
+
+    hello
+
+ db.sqlite3 | Bin [31m274432[m -> [32m274432[m bytes
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+
+[33mcommit 9107e86bfec22b579b07234597b00bfba3599c70[m
+Author: SanoManjiroa <hrmanagerprogress@gmail.com>
+Date:   Mon Mar 16 05:52:49 2026 +0500
+
+    done
+
+ .gitattributes                                     |   1 [32m+[m
+ HomeEdu2026-mirror.git/HEAD                        |   1 [32m+[m
+ HomeEdu2026-mirror.git/config                      |  11 [32m++[m
+ HomeEdu2026-mirror.git/description                 |   1 [32m+[m
+ HomeEdu2026-mirror.git/hooks/applypatch-msg.sample |  15 [32m++[m
+ HomeEdu2026-mirror.git/hooks/commit-msg.sample     |  24 [32m+++[m
+ .../hooks/fsmonitor-watchman.sample                | 174 [32m+++++++++++++++++++++[m
+ HomeEdu2026-mirror.git/hooks/post-update.sample    |   8 [32m+[m
+ HomeEdu2026-mirror.git/hooks/pre-applypatch.sample |  14 [32m++[m
+ HomeEdu2026-mirror.git/hooks/pre-commit.sample     |  49 [32m++++++[m
+ .../hooks/pre-merge-commit.sample                  |  13 [32m++[m
+ HomeEdu2026-mirror.git/hooks/pre-push.sample       |  53 [32m+++++++[m
+ HomeEdu2026-mirror.git/hooks/pre-rebase.sample     | 169 [32m++++++++++++++++++++[m
+ HomeEdu2026-mirror.git/hooks/pre-receive.sample    |  24 [32m+++[m
+ .../hooks/prepare-commit-msg.sample                |  42 [32m+++++[m
+ .../hooks/push-to-checkout.sample                  |  78 [32m+++++++++[m
+ .../hooks/sendemail-validate.sample                |  77 [32m+++++++++[m
+ HomeEdu2026-mirror.git/hooks/update.sample         | 128 [32m+++++++++++++++[m
+ HomeEdu2026-mirror.git/info/exclude                |   6 [32m+[m
+ .../00/5b7768c8e38b3efb3b5ed217ef8907924c514d      | Bin [31m0[m -> [32m1932[m bytes
+ .../00/8c03386afdd97ebb71b56e68f1329a3eb0439e      | Bin [31m0[m -> [32m1200240[m bytes
+ .../00/d084571f91483438399a244c6e6d69a67eac38      | Bin [31m0[m -> [32m2415359[m bytes
+ .../01/205d12817058ef59cbd715310e841016083b5c      | Bin [31m0[m -> [32m102[m bytes
+ .../02/f283abada802aa2dc4fab5181c166ab711b75a      |   1 [32m+[m
+ .../03/619382375b60b3855f683de63200e32b63a573      | Bin [31m0[m -> [32m436[m bytes
+ .../04/b25e9684ac096bfbb8ed66c1a13387baf2f3cc      | Bin [31m0[m -> [32m2247[m bytes
+ .../04/c02741ad3052841a6eae6ac680b571699a8d3a      | Bin [31m0[m -> [32m949[m bytes
+ .../05/c5253139e86218722112be4d2268877c41a24e      | Bin [31m0[m -> [32m513[m bytes
+ .../07/0b61a26dd6fdd1e1d468b391ab37ac8eff4c57      | Bin [31m0[m -> [32m439[m bytes
+ .../0a/a8de6c280aeab9d160c8d688dfcd9ac14710d9      | Bin [31m0[m -> [32m126[m bytes
+ .../0b/97b284c1c288a05ba0c4c26be4b286c01d4d4b      | Bin [31m0[m -> [32m524[m bytes
+ .../0c/ad000b3a9aacbd7f0704f3ce60e52ffd5f7702      | Bin [31m0[m -> [32m194900[m bytes
+ .../0c/defff8974e7cfa044057753980f7215c0847cd      |   1 [32m+[m
+ .../10/504d4a8415ce8a543e248477cd05da12eb43ba      | Bin [31m0[m -> [32m1702[m bytes
+ .../10/aa561abba789fe874a173b6e8d178ab6c707b8      | Bin [31m0[m -> [32m170[m bytes
+ .../11/280700151041ff19a4b41ec33a960921da884a      | Bin [31m0[m -> [32m277813[m bytes
+ .../13/507945b4e462cfc813f7e9d8117571aa60caaf      | Bin [31m0[m -> [32m124212170[m bytes
+ .../13/bf564605e4785d8cbb21d1bb925fca4ab2f645      | Bin [31m0[m -> [32m978995[m bytes
+ .../13/ffd50e251ca1b9eafe3f40417ccbdb24b12cf4      | Bin [31m0[m -> [32m683[m bytes
+ .../18/59114cd462039a0c52f8c5d11db9d5c13298f8      | Bin [31m0[m -> [32m340[m bytes
+ .../1a/86433c223039bda5f68f8b6ef10d15e5e0eff7      | Bin [31m0[m -> [32m102485[m bytes
+ .../1b/a7b40bef7ef1f6efbe0718d3d00ac3f9f3910e      | Bin [31m0[m -> [32m522[m bytes
+ .../1b/c8724a79a21465291b3c0424f1280dd4eda9ac      | Bin [31m0[m -> [32m436[m bytes
+ .../1b/de0c15a245e2a8aef5af1051ea9a4876c19245      |   1 [32m+[m
+ .../1c/39f672103d721b9e82e3d98f35f2f5051a7a9f      |   2 [32m+[m
+ .../1c/6b99fc0946c3f41df99174e3621eb88d3c23e7      | Bin [31m0[m -> [32m380[m bytes
+ .../1c/a64ae5b08ed18efda27c9a58a8496d31afac2a      | Bin [31m0[m -> [32m205[m bytes
+ .../1d/52c260f2987b63385bf9aa4e04eb7a410a0202      | Bin [31m0[m -> [32m422[m bytes
+ .../1d/8e9f6ae6df03220b2c10200e83dc45e9261ee1      | Bin [31m0[m -> [32m340[m bytes
+ .../1e/bc614c138d46e2ad019a3e9095d37ba610d7f0      | Bin [31m0[m -> [32m3182[m bytes
+ .../1e/e84c4e896b8e43b5031e3cd83573f938bafbb2      | Bin [31m0[m -> [32m292732[m bytes
+ .../1f/664a4d6d60780bcc9f5830257b4455505b9489      |   3 [32m+[m
+ .../1f/8118b68339bcf3c3d6abc87636fc819fd75014      | Bin [31m0[m -> [32m125[m bytes
+ .../1f/c03c6232ab7d1232cf7af609ce82d79a45e66d      | Bin [31m0[m -> [32m2861[m bytes
+ .../20/8922ea48e6cadc36c52b3380dba23b9c787f4d      | Bin [31m0[m -> [32m714[m bytes
+ .../20/8a00570578b507081cb1e77ff8bb75e3f13b22      | Bin [31m0[m -> [32m478[m bytes
+ .../21/098163471b9adb5abd12033b15e0a1cb80cbd5      | Bin [31m0[m -> [32m911[m bytes
+ .../21/5482c45a6a23b9357c134ba7c57545ccd21417      | Bin [31m0[m -> [32m95009[m bytes
+ .../21/7d4eee248434ef4680579d69bd2f2caf9ebfb5      | Bin [31m0[m -> [32m16123368[m bytes
+ .../21/c9afcadbb802ebe981d83083d28f30df83cae1      | Bin [31m0[m -> [32m239[m bytes
+ .../22/8854f3b00be502dbb2deed17020bbfe915556d      | Bin [31m0[m -> [32m489[m bytes
+ .../24/2b81a45f8540831ef7c40536f79530b6652c62      | Bin [31m0[m -> [32m264[m bytes
+ .../24/f3bc2d61addd21f3d6c65f603e647ab8480fe0      |   2 [32m+[m
+ .../25/a8805aa025a301edc5b224614e2d1b77658952      | Bin [31m0[m -> [32m531[m bytes
+ .../25/d89c6870401d398e81d5cb6dfeca6a25dee4fd      | Bin [31m0[m -> [32m424[m bytes
+ .../27/b562e48c87398c00927ac81bc3e5c5e2d5c5e0      | Bin [31m0[m -> [32m45873[m bytes
+ .../28/651b6a2021d85bde9aba35ce115dafa6132122      | Bin [31m0[m -> [32m747[m bytes
+ .../2a/8b404b60fad14a4a0fc8fa08f50fad3ba428df      | Bin [31m0[m -> [32m492[m bytes
+ .../2b/74058d23746b6aa789693573283ed969821274      | Bin [31m0[m -> [32m480[m bytes
+ .../2c/5649d31089b222143ad84b00aac9c4136905c5      | Bin [31m0[m -> [32m477[m bytes
+ .../2d/17b9d8e057659eba3730ad1917efd98ef89a5c      | Bin [31m0[m -> [32m584[m bytes
+ .../2e/0d3832c9299c3994f627cd64ed0341a5da7b14      | Bin [31m0[m -> [32m304[m bytes
+ .../2e/d5f066465a7f25a93b48b9f09282e176ffbf0f      | Bin [31m0[m -> [32m269[m bytes
+ .../2f/0c5fb0c2f24cd7fbc43d07b8915049c58e6a5e      | Bin [31m0[m -> [32m127[m bytes
+ .../30/255ff377719751d344db5ffb76e5979bac077c      | Bin [31m0[m -> [32m445[m bytes
+ .../30/69c6f27bfdec0b246d21311f50951e5ed6c356      | Bin [31m0[m -> [32m447[m bytes
+ .../30/75c26bf0a774bff11cb1ea89a72ce38488792f      | Bin [31m0[m -> [32m598[m bytes
+ .../31/d8dabf1b0f0701fa4e412716c4d1c82e103a08      | Bin [31m0[m -> [32m98938[m bytes
+ .../32/49f83ebdd4195767327e573017b1d1774c7ecc      | Bin [31m0[m -> [32m747[m bytes
+ .../32/e5ac7de893370dfbbffa11a373a9c3b3662d12      | Bin [31m0[m -> [32m468[m bytes
+ .../33/5626482285a715f3952d803fd3c08e947e3534      | Bin [31m0[m -> [32m710[m bytes
+ .../35/8572a6576bb33f5a4a16763803c2769d48f278      | Bin [31m0[m -> [32m48023[m bytes
+ .../35/952ef446cd24a7c3216b897b04f0facafce872      | Bin [31m0[m -> [32m225[m bytes
+ .../36/049deaa7892832bcadd28557a185585e89e349      | Bin [31m0[m -> [32m61206[m bytes
+ .../37/910431a0c8167c71878b0077bf4454fb1720c5      | Bin [31m0[m -> [32m6055[m bytes
+ .../3b/19285734251bd44ba90495f3edf1429417937f      |   2 [32m+[m
+ .../3c/2b9728ce0dcbb743a6028f5f9a1d5889e09abc      | Bin [31m0[m -> [32m441[m bytes
+ .../3d/5bf09dbd5b041381511a5c0becbdf6cc9c16ac      | Bin [31m0[m -> [32m564[m bytes
+ .../3d/a463abe25dc228ed60ecf6a062fd8bcf0922af      | Bin [31m0[m -> [32m179[m bytes
+ .../3d/ac1976338d738
